@@ -1,0 +1,48 @@
+{
+    "name": "0.tsx",
+    "version": "1.0.50",
+    "main": "index.js",
+    "license": "MIT",
+    "dependencies": {
+        "animejs": "3.2.1",
+        "antd": "4.15.3",
+        "nodemailer": "6.5.0",
+        "react": "17.0.2",
+        "styled-components": "5.2.3",
+        "typescript": "^4.2.4"
+    },
+    "gitHead": "3886acf1ed050bdafa97b1af350bca6827484c3b",
+    "_id": "0.tsx@1.0.50",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "lerna/4.0.0/node@v14.16.0+x64 (win32)",
+    "dist": {
+        "integrity": "sha512-ROMJGpyNuCdBP/s8riM4oU804ShqiQIb6sPXN20t/xfJRdxBgz4zhMJwPNe7Im6WF40fMo9yHDeRSchJOEehXA==",
+        "shasum": "e5fe31355cc3229ac660d5872c5cc8abe859b131",
+        "tarball": "https://registry.npmjs.org/0.tsx/-/0.tsx-1.0.50.tgz",
+        "fileCount": 9,
+        "unpackedSize": 10268,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgze5hCRA9TVsSAnZWagAAl6wP/1ExtkcdmiNu5xy8lTG6\nEeKFBcBadz2ZWrNLe+Rk0v3O0VQiIMfJEUnMm+uTOlmDdN7Ztqqz5PhH7rqp\nByaKz/Ds5rhO/Z9GhRC4sQBtVW8kAxZch2rKETZ4XldGaOcg0Y8LRidniChq\nvbXEDN2VqbRHCoHXes7s/XRyxsrvgRW4pvU4TaeBsJzI5A/MlAAHcz4nAHVT\nfSipJy9K0lKWqpT/BsSnbKq0oyrknNadt8HjOSxHAdUy+dfxJGdjV+4LtCch\nzofaI/3W/zB+j1cGo6stZUr689g3khxcZe7m8pEYBbW6orPs2TD8s5YFppx/\nOdZuMfcQsmA6jUd9p20me+FE68q1v9Xm0RvEmIgCwr+oq+eFR7JR4TM/p0TG\nBRr1wSxraYmObon86UYN7lbxZHgMyWGryray8DDTmwDJWdc/fJmxGrY8tJMW\ngxyfsSl90+IkQDvdc4uFjwrJlmlQHcKC2nr32owwim1MeiaUCKpAPnZofIl5\nvOlwFkiax2yUhyY/dStvA4l8MedLkbLjI9iI5A3jv2uu0Uo0ACf5Xs15SD0u\n8sHVtnuyRN4ZzVBEKCMfg6cCTDsLBsHqX7LNvHE7X5ogr+CRcC6VpcWZKFik\n5l1PShEX0KuyGqFtJbGvWIx9PKY5rbPXC/whHEfEWA5jnkUSXD8j5fxh3xO7\nY4K7\r\n=OygM\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBwprSGFKe8/qHTNRNyc5Yozjg+xdphfS4ftOB5uFZb6AiBzDVrj7qFOx82hpjzkQY55Pqpf28h3kxKaib+CFgzmDw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kitchens",
+        "email": "kitchens@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kitchens",
+            "email": "kitchens@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0.tsx_1.0.50_1624108640851_0.32324256463154466"
+    },
+    "_hasShrinkwrap": false
+}
