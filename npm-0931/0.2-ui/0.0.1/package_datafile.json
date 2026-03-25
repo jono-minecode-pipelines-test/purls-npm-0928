@@ -1,0 +1,66 @@
+{
+    "name": "0.2-ui",
+    "version": "0.0.1",
+    "main": "dist/lib/limit.js",
+    "module": "dist/lib/limit.esm.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "3.0.3",
+        "github-markdown-css": "4.0.0",
+        "marked": "1.1.1",
+        "prismjs": "1.21.0",
+        "rollup-plugin-esbuild": "4.9.3",
+        "rollup-plugin-scss": "3.0.0",
+        "rollup-plugin-terser": "7.0.2",
+        "rollup-plugin-vue": "^6.0.0",
+        "sass": "1.54.5",
+        "vite": "3.0.9",
+        "vue": "3.2.37",
+        "vue-router": "4"
+    },
+    "peerDependencies": {
+        "github-markdown-css": "4.0.0",
+        "vue": "3.2.37"
+    },
+    "dependencies": {
+        "rollup": "2.66"
+    },
+    "gitHead": "df4ccbe396a3fa0b6ba4018aaacd4936bfa19b5a",
+    "description": "> \u4e3a\u5565\u8981\u53eb0.2\u2103 \u7075\u611f\u6765\u81ea\u4e8e \u4e00\u90e8\u5df4\u9ece\u91ce\u73ab\u7470\u7684\u7535\u5f71\uff0c\u4e2d\u6709\u8fd9\u6837\u7684\u4e00\u53e5\u8bdd: \u6216\u8bb8\u4f60\u7684\u4eba\u751f\u9047\u5230\u8fc7\u5f88\u591a\u4eba\uff0c\u4f46\u662f\u552f\u6709\u751f\u547d\u4e2d\u7684\u90a3\u4e2a\u4eba\uff0c\u624d\u80fd\u4f7f\u4f60\u7684\u4f53\u6e29\u4e0a\u53470.2\u2103\uff0c\u8fd9\u5c31\u662f\u6765\u81ea\u7231\u60c5\u7684\u6e29\u5ea6",
+    "_id": "0.2-ui@0.0.1",
+    "_nodeVersion": "18.11.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-3FcuKOnKbPOTt3VLHFBDDwNEGaYaOcGRT764aeBO42pmK72Drrtz0aKHBOK1on57OVMAOZVrRL0Ia/Y061Hp+w==",
+        "shasum": "ce456e7deede92f877b3ce93be7eedaa06bfcc42",
+        "tarball": "https://registry.npmjs.org/0.2-ui/-/0.2-ui-0.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 10895,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD5hXprKblYKkIDx/oNvw5KgIBFw+eJco5M7nRsJ1ZNHQIgWwA4UvHzviWkJ/Uu1DAoGzct860iXO5CQjcqhS/UMhU="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkEE87ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqrQBAAlReiuOsiLEdupRY6ffWQx9Z1ydpB5zr39ZzZM+gWbVdIS/mS\r\nCN57IB/adF0ECg2ySrNEtv4j0JKpfogvYFuISRByd64tZtmJ8yyvA7vEm5BF\r\n/UyjGsV0SVeJbOfR3J1Z4zHNuBLLB0oEHmxmrbFBv6NEQAmSeMIFmgeqic88\r\nI6de7KwLz6jssx8m9Jig292M6ki/ZHjUeiWQMyZyu8V9amMfpi3JyQd822a+\r\nVBrXKHMYr2CGdB6qhS0HNEZOgFuNrDBz9FD1d6YLn7lBJU98pczaAVB3GyIw\r\nBe+uYTjD24W0VEbGQKFqQUMg3YralLxgYgNaRQhh7qhlxOaKWNzoNs3EmdRt\r\n/ihb5WRC8ejlZNiCFtL3cj9eIYoDmmF8AOop5cSs9PH9yUy3H9XdC05E5F7U\r\njCuOw7G6G/7dJsQWzBob1F7KaiusykIFpGfULfcdOZGLACdlfpmpKNgVNObC\r\natqbWmTnn/AJxujuuivIgjtx1S4dFILEedutzT9kItkGQCa7y2W0Eb1rNfzO\r\nNjpbpzQpOyewKQ5Tbh2GLfKa4pYUTD+B5ChSeWHnJ9BMnis+UWj7jrqUMa6N\r\n5927FK7JnD+TbaloWvsVDA9QWhikZY6sTTBlhQbmGaGwKRlc5XCFa614S9Kv\r\nsajcnh4NeFERieBjRRbeYNeGBwtKI99EbVY=\r\n=2lSe\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "jackztao",
+        "email": "jackwang.0212@icloud.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jackztao",
+            "email": "jackwang.0212@icloud.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0.2-ui_0.0.1_1678790459031_0.4734316967598404"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,54 @@
+{
+    "name": "-list-application",
+    "version": "2.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-list-application": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-list-application@2.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-945riKW7hq04a8CdpWEyMtI3wgF+M4T/NsIEHjVbCFDrzbXZlbjCAcvA/GEO4HuXYaZ2zxZAzqmIAhbta81Vmg==",
+        "shasum": "94646b1670a2af151fee1e7f23b625f42eedfed1",
+        "tarball": "https://registry.npmjs.org/-list-application/-/-list-application-2.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17751,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDVCttJKzX7VWUAurk8+s1/XEYrmxL/ky+VeaUpB+VUTAIhAOxFisMo1/pEU2rBj9GLCYW6WcJ45PpNDYBVPlB57FW/"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shahzaibaslam",
+        "email": "aslamshazaib@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shahzaibaslam",
+            "email": "aslamshazaib@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-list-application_2.0.0_1717152945143_0.2769493375133303"
+    },
+    "_hasShrinkwrap": false
+}
